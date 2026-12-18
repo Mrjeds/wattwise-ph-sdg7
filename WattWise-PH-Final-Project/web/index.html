@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WattWise PH — SDG 7 Energy Assistant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/web/style.css?v=5">
+  <script src="/web/chat.js?v=5" defer></script>
+</head>
+<body>
+  <div class="bg-orb bg-orb-1" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb-2" aria-hidden="true"></div>
+
+  <main class="app-shell">
+    <header class="app-header">
+      <div class="brand">
+        <div class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="badge">UN SDG 7 · Affordable &amp; Clean Energy</span>
+          <h1>WattWise PH</h1>
+          <p>Philippine electricity savings, DOE appliance efficiency &amp; rooftop solar guide</p>
+        </div>
+      </div>
+      <button type="button" id="reset" disabled>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M3 12a9 9 0 1 0 3-6.7L3 8"/>
+          <path d="M3 3v5h5"/>
+        </svg>
+        New chat
+      </button>
+    </header>
+
+    <section class="suggestions" aria-label="Quick questions">
+      <span class="suggestions-label">Quick topics</span>
+      <div class="chip-row">
+        <button type="button" class="chip" data-prompt="What is the capacity limit for RA 9513 net-metering in the Philippines?">RA 9513 Net-Metering</button>
+        <button type="button" class="chip" data-prompt="How much does a 950W non-inverter aircon cost per month if used 8 hours a day at ₱13.50/kWh?">Aircon Monthly Cost</button>
+        <button type="button" class="chip" data-prompt="Compare my 950W non-inverter aircon with a 550W inverter aircon for 8 hours a day.">Inverter Savings</button>
+        <button type="button" class="chip" data-prompt="Our monthly Meralco bill is ₱5,500. What solar panel size fits our house?">Solar Sizing</button>
+        <button type="button" class="chip" data-prompt="Who qualifies for the Lifeline Rate electricity discount in the Philippines?">Lifeline Rate</button>
+      </div>
+    </section>
+
+    <section id="messages" aria-label="Conversation" aria-live="polite"></section>
+
+    <footer class="composer-wrap">
+      <div class="status-bar">
+        <span class="status-dot" aria-hidden="true"></span>
+        <p id="status" role="status">Connecting…</p>
+      </div>
+
+      <form id="chat">
+        <div id="image-preview" class="image-preview" hidden>
+          <img id="preview-img" alt="Attached appliance label">
+          <div class="preview-meta">
+            <span class="preview-tag">Attached photo</span>
+            <span id="preview-name"></span>
+          </div>
+          <button type="button" id="remove-image" aria-label="Remove attached photo">&times;</button>
+        </div>
+
+        <div class="input-row">
+          <input type="file" id="image-input" accept="image/*" class="sr-only">
+          <label for="image-input" id="attach" class="attach-btn" title="Attach, paste (Ctrl+V), or drop an appliance photo">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="3"/>
+              <circle cx="8.5" cy="8.5" r="1.5"/>
+              <path d="M21 15l-5-5L5 21"/>
+            </svg>
+            <span>Photo</span>
+          </label>
+          <textarea id="message" rows="1" maxlength="1500" placeholder="Ask about kWh costs, solar sizing, or paste/upload a wattage label photo…" required></textarea>
+          <button id="send" disabled>
+            <span>Send</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 2L11 13"/>
+              <path d="M22 2L15 22l-4-9-9-4 20-7z"/>
+            </svg>
+          </button>
+        </div>
+      </form>
+    </footer>
+  </main>
+</body>
+</html>

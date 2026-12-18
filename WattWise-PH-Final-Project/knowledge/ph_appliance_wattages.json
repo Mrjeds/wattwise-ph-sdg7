@@ -1,0 +1,62 @@
+[
+  {
+    "appliance": "LED Bulb (9W)",
+    "typical_watts": 9,
+    "category": "Lighting",
+    "notes": "Replaces a 60W incandescent bulb (~85% energy reduction)."
+  },
+  {
+    "appliance": "Incandescent Bulb (60W)",
+    "typical_watts": 60,
+    "category": "Lighting",
+    "notes": "Legacy high-wattage bulb; DOE recommends replacing with LED."
+  },
+  {
+    "appliance": "Stand Electric Fan (16-inch)",
+    "typical_watts": 55,
+    "category": "Cooling",
+    "notes": "Typical 45W–65W depending on speed setting."
+  },
+  {
+    "appliance": "Air Conditioner 1.0 HP (Non-Inverter)",
+    "typical_watts": 950,
+    "category": "Cooling",
+    "notes": "Compressor runs at full power continuously when cooling."
+  },
+  {
+    "appliance": "Air Conditioner 1.0 HP (Inverter, average load)",
+    "typical_watts": 550,
+    "category": "Cooling",
+    "notes": "Variable-speed compressor modulates down once room reaches 25C; typical average draw 450W–650W."
+  },
+  {
+    "appliance": "Refrigerator (Inverter, medium ~8 cu.ft.)",
+    "typical_watts": 110,
+    "category": "Refrigeration",
+    "notes": "Runs 24/7 with cycling compressor; typical daily consumption ~0.9–1.3 kWh/day."
+  },
+  {
+    "appliance": "Rice Cooker (1.8L)",
+    "typical_watts": 700,
+    "category": "Cooking",
+    "notes": "High wattage during active cooking (~30 mins); low wattage on keep-warm."
+  },
+  {
+    "appliance": "Electric Flat Iron",
+    "typical_watts": 1100,
+    "category": "Laundry",
+    "notes": "High wattage; DOE recommends batch ironing to minimize reheating."
+  },
+  {
+    "appliance": "LED TV (43-inch)",
+    "typical_watts": 75,
+    "category": "Entertainment",
+    "notes": "Unplug when not in use to avoid standby phantom power."
+  },
+  {
+    "appliance": "Laptop / Study Setup",
+    "typical_watts": 65,
+    "category": "Work/Study",
+    "notes": "Much lower power than a desktop PC with dedicated GPU (250W–450W)."
+  }
+]
